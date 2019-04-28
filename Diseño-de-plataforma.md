@@ -1,4 +1,4 @@
-# Características
+# Características generales
 
 La plataforma consistiría en una aplicación web la cual permitiría a:
 
@@ -18,9 +18,9 @@ El uso de los EMAT generaría una gran cantidad de datos sumamente valiosos para
 
 A continuación se puede ver la relación entre los actores y la aplicación.
 
-![](http://drive.google.com/uc?export=view&id=1zA_7G_BSHWjZgmbkQoHsuFALSl76zH3X)
+![](http://drive.google.com/uc?export=view&id=1OGCVKpDbe3TGM4obnyhT7oriA-S9f_-8)
 
-## Actores
+# Actores
 
 **Medico/Clínica**
 
@@ -41,3 +41,8 @@ A continuación se puede ver la relación entre los actores y la aplicación.
 * Aporta donaciones considerablemente altas para la compra de un EMAT con el fin de hacer una contribución al area de Salud.
 * No recibe ganancias, pero tiene acceso a la información generada por el EMAT y procesada por la plataforma.
 
+# Diagrama de dominio
+
+A continuación se muestra un diagrama de dominio que muestra la relación entre las entidades de interés.
+
+![Domain Diagram](http://drive.google.com/uc?export=view&id=1oVTRkT78ImGv3qub-jaTAtXTI4KZWe4P)
