@@ -46,3 +46,33 @@ A continuación se puede ver la relación entre los actores y la aplicación.
 A continuación se muestra un diagrama de dominio que muestra la relación entre las entidades de interés.
 
 ![Domain Diagram](http://drive.google.com/uc?export=view&id=1oVTRkT78ImGv3qub-jaTAtXTI4KZWe4P)
+
+# Modulos de la aplicación
+
+**Catálogo de equipo requerido**
+
+Se muestran los equipos requeridos y permitiría que inversionistas aporten una cantidad de dinero para así convertirse en socios.
+
+**Catálogo de Equipo disponible**
+
+Se muestran los equipos disponibles existentes para la realización de estudios especializados los cuales estarán divididos por categorías (Cardiología, oncología, Hematología, etc.) se mostrará la ubicación en la que cada equipo se encuentra instalado.
+
+**Módulo de Analytics**
+
+Los patrocinadores tendrán de manera independiente acceso a la información relacionada con el equipo en el que invirtieron, se podrá monitorear la frecuencia de uso y médicos que lo han utilizado, fechas de mantenimiento, etc, además de los datos arrojados por el equipo.
+
+**Módulo de Pagos**
+
+Permitiría 3 operaciones de ingresos. 
+
+* Deposito por socios para la compra de un EMAT.
+* Donación de un patrocinador par la compra de un EMAT.
+* Pago por estudio realizado del EMAT
+
+Permitiría 2 operaciones de egresos. 
+
+* Deposito hacia los socios por estudio realizado del EMAT
+* Deposito al dueño del EMAT para gastos operativos y de mantenimiento.
+
+Este módulo tendrá los precios establecidos para los servicios de cada equipo para evitar discrepancias. La institución al momento de registrar la visita del paciente debe de registrar el pago correspondiente, con un folio determinado para su rastreo dentro de sistema. Una vez registrado el folio y cantidad en el sistema, la Plataforma habrá de dividir en los porcentajes previamente acordados entre las partes involucradas. Una vez determinado el monto correspondiente a cada parte, la plataforma realizara el depósito en las cuentas registradas poniendo como referencia el número de folio que inicialmente registro la institución al proporcionar el servicio. 
+
