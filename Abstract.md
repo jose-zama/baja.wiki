@@ -1,6 +1,6 @@
 # Abstract
 
-Como resultado del hackaton se diseñó una plataforma web con el objetivo de facilitar la compra y acceso de Equipo Médico de Alta Tecnología (EMAT). 
+El motivo de la presente propuesta es el facilitar que aquellas instituciones de escasos recursos que tengan la necesidad de adquirir Equipos de Alta Tecnología (EMAT) para poder satisfacer las necesidades de atención, detección o tratamiento de padecimientos en sus pacientes, la obtención de ellos por medio de una plataforma en la que se pueda contactar, negociar e interactuar con posibles Patrocinadores, y Socios potenciales que les interese invertir. 
 
 La plataforma permitiría que los interesados:
 
