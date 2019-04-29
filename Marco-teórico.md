@@ -5,4 +5,4 @@ Tomando como referencia la ciudad de Tijuana en el estado de Baja California, la
 Gran parte del éxito de una industria, depende de la **conectividad de sus individuos**, que se deriva de la habilidad de transformar las **relaciones económicas, políticas y sociales** a una escala regional o global, que le den una mayor proyección a la industria. Se debe contar con los siguientes ingredientes: **capital intelectual, capital humano, capital económico y capital social y conectividad**.(http://www.promexico.gob.mx/documentos/mapas-de-ruta/dispositivos-medicos.pdf)
 
 
-Ir a [Diseno de plataforma](https://github.com/jose-zama/baja/wiki/Dise%C3%B1o-de-plataforma)
+Ir a [Diseño de plataforma](https://github.com/jose-zama/baja/wiki/Dise%C3%B1o-de-plataforma)
