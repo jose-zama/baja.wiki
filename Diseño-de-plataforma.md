@@ -4,7 +4,7 @@ La plataforma consistiría en una aplicación web la cual permitiría a:
 
 ## Compra de EMAT a través de co-financiamiento
 
-Personas físicas o morales(hospitales) podrían registrar un EMAT para su expresar la necesidad de un EMAT. A su vez, usuarios dados de alta como inversionistas, podrán invertir y recibir un porcentaje de ganancias una vez el EMAT sea puesto en funcionamiento. 
+Personas físicas o morales(hospitales) podrían registrar un EMAT el cual es necesario para la sociedad. A su vez, usuarios dados de alta como inversionistas, podrán invertir y recibir un porcentaje de ganancias una vez el EMAT sea puesto en funcionamiento. 
 
 Organizaciones gubernamentales, centros de investigación, universidades, organizaciones civiles sin fines de lucro, proveedores y similares podrían hacer donaciones, dinero libre de impuestos, y convertirse así en patrocinadores.
 
