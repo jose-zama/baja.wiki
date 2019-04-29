@@ -25,3 +25,5 @@ A continuación se en lista las categorías de **EMAT**:
 * Tomógrafo
 
 http://www.cenetec.salud.gob.mx/contenidos/biomedica/mapa.html
+
+Ir a [Marco Teorico](https://github.com/jose-zama/baja/wiki/Marco-te%C3%B3rico)
